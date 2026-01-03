@@ -1,0 +1,36 @@
+# streamlit
+# streamlit-plotly-events
+# pandas
+# numpy
+# scipy
+# scanpy
+# scikit-learn
+# plotly
+# kaleido
+# requests
+
+# Core
+streamlit==1.29.0
+streamlit-plotly-events==0.0.6
+
+# Data
+pandas==1.5.3
+numpy==1.23.5
+scipy==1.10.1
+
+# ML / Bioinformatics
+scanpy==1.9.6
+scikit-learn==1.2.2
+
+# Visualization
+plotly==5.18.0
+kaleido==0.2.1
+
+# Utilities
+requests==2.31.0
+
+# Compatibility pins (CRITICAL)
+numcodecs==0.11.0
+zarr==2.14.2
+anndata==0.9.2
+xarray==2023.1.0
